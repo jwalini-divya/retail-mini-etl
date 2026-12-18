@@ -9,3 +9,5 @@ python -m venv .venv
 pip install -r requirements.txt
 python src/etl.py
 python -m pytest -q
+
+- Feature branch workflow verified.
